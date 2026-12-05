@@ -1,4 +1,22 @@
-# Redis Server Implementation in Node.js
+<div align="center">
+
+# 🟥 redis-clone-js
+
+### A Redis-compatible server written from scratch in Node.js: speaks RESP over TCP, works with `redis-cli`.
+
+[![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](#)
+[![RESP](https://img.shields.io/badge/protocol-RESP-DC382D?style=for-the-badge&logo=redis&logoColor=white)](https://redis.io/docs/latest/develop/reference/protocol-spec/)
+![Zero dependencies](https://img.shields.io/badge/dependencies-0-brightgreen?style=for-the-badge)
+
+</div>
+
+---
+
+## About
+
+Built while following the CodeCrafters "Build your own Redis" challenge.
+
 
 A lightweight implementation of a Redis-like server using Node.js. This project creates a TCP server that handles basic Redis commands and supports key-value storage with optional expiration.
 
